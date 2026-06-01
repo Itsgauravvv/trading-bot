@@ -219,7 +219,7 @@ pip install python-binance python-dotenv
 
 ## Author
 
-**Purva Joshi**
+**Gaurav Joshi**
 
 B.Tech CSE (AI & ML)
 
